@@ -1,6 +1,3 @@
-=== DUAL PAPER BOT — 2026-11-28 21:35 UTC ===
-[ORIGINAL] NEW SELL SOLUSDT @ 70.8800 tgt 70.8400 sl 74.0779 RR 0.01 (11-28 13:00)
-[ORIGINAL] NEW SELL XRPUSDT @ 0.9405 tgt 0.9339 sl 0.9577 RR 0.38 (11-28 13:00)
-[MODIFIED] NEW SELL XRPUSDT @ 0.9405 tgt 0.8930 sl 0.9577 RR 2.76 (11-28 13:00)
-ORIGINAL: 295 closed | win 55% | PF 0.8 | exp -0.071% | 2 open | equity $8,352 (-16.5%)
+=== DUAL PAPER BOT — 2026-11-29 02:52 UTC ===
+ORIGINAL: 297 closed | win 55% | PF 0.8 | exp -0.069% | 0 open | equity $8,377 (-16.2%)
 MODIFIED: 18 closed | win 39% | PF 1.71 | exp +1.063% | 1 open | equity $10,488 (+4.9%)
