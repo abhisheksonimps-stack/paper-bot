@@ -1,18 +1,6 @@
 {
-  "equity": 10488.052298795048,
-  "open": [
-    {
-      "symbol": "XRPUSDT",
-      "side": "SELL",
-      "entry_ts": 1795870800000,
-      "entry": 0.9405,
-      "target": 0.893,
-      "sl": 0.957712,
-      "rr": 2.76,
-      "opened_at": "2026-11-28T21:35:17.807473+00:00",
-      "status": "OPEN"
-    }
-  ],
+  "equity": 10375.148525480683,
+  "open": [],
   "closed": [
     {
       "symbol": "BNBUSDT",
@@ -283,7 +271,22 @@
       "r_mult": 2.752,
       "closed_ts": 1795442400000,
       "equity_after": 10488.05
+    },
+    {
+      "symbol": "XRPUSDT",
+      "side": "SELL",
+      "entry_ts": 1795870800000,
+      "entry": 0.9405,
+      "target": 0.893,
+      "sl": 0.957712,
+      "rr": 2.76,
+      "opened_at": "2026-11-28T21:35:17.807473+00:00",
+      "status": "LOSS",
+      "net_pct": -1.97,
+      "r_mult": -1.076,
+      "closed_ts": 1796094000000,
+      "equity_after": 10375.15
     }
   ],
-  "last_scan_ts": 1796083200000
+  "last_scan_ts": 1796144400000
 }
