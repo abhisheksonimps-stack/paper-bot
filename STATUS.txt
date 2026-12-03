@@ -1,4 +1,3 @@
-=== DUAL PAPER BOT — 2026-12-02 15:29 UTC ===
-[ORIGINAL] NEW SELL BTCUSDT @ 59696.3200 tgt 59585.5300 sl 61623.0000 RR 0.06 (12-02 00:00)
-ORIGINAL: 301 closed | win 54% | PF 0.79 | exp -0.072% | 1 open | equity $8,277 (-17.2%)
+=== DUAL PAPER BOT — 2026-12-03 17:54 UTC ===
+ORIGINAL: 302 closed | win 55% | PF 0.79 | exp -0.071% | 0 open | equity $8,278 (-17.2%)
 MODIFIED: 19 closed | win 37% | PF 1.59 | exp +0.903% | 0 open | equity $10,375 (+3.8%)
