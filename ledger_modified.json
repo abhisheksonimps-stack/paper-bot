@@ -11,6 +11,17 @@
       "rr": 2.37,
       "opened_at": "2026-12-13T06:15:35.330788+00:00",
       "status": "OPEN"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "BUY",
+      "entry_ts": 1797141600000,
+      "entry": 1487.84,
+      "target": 1597.87,
+      "sl": 1448.98622,
+      "rr": 2.83,
+      "opened_at": "2026-12-13T22:39:29.560246+00:00",
+      "status": "OPEN"
     }
   ],
   "closed": [
@@ -330,5 +341,5 @@
       "equity_after": 10160.67
     }
   ],
-  "last_scan_ts": 1797138000000
+  "last_scan_ts": 1797195600000
 }
