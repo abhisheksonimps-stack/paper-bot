@@ -1,3 +1,5 @@
-=== DUAL PAPER BOT — 2026-12-12 15:24 UTC ===
-ORIGINAL: 309 closed | win 55% | PF 0.74 | exp -0.094% | 0 open | equity $8,136 (-18.6%)
-MODIFIED: 21 closed | win 33% | PF 1.26 | exp +0.456% | 0 open | equity $10,161 (+1.6%)
+=== DUAL PAPER BOT — 2026-12-13 06:15 UTC ===
+[ORIGINAL] NEW BUY BNBUSDT @ 453.4000 tgt 453.6200 sl 446.8944 RR 0.03 (12-13 04:00)
+[MODIFIED] NEW BUY BNBUSDT @ 453.4000 tgt 468.8000 sl 446.8944 RR 2.37 (12-13 04:00)
+ORIGINAL: 309 closed | win 55% | PF 0.74 | exp -0.094% | 1 open | equity $8,136 (-18.6%)
+MODIFIED: 21 closed | win 33% | PF 1.26 | exp +0.456% | 1 open | equity $10,161 (+1.6%)
