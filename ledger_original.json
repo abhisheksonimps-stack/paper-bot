@@ -1,40 +1,6 @@
 {
-  "equity": 8130.66019370322,
-  "open": [
-    {
-      "symbol": "ETHUSDT",
-      "side": "BUY",
-      "entry_ts": 1797141600000,
-      "entry": 1487.84,
-      "target": 1491.48,
-      "sl": 1448.98622,
-      "rr": 0.09,
-      "opened_at": "2026-12-13T22:39:29.551313+00:00",
-      "status": "OPEN"
-    },
-    {
-      "symbol": "SOLUSDT",
-      "side": "BUY",
-      "entry_ts": 1797141600000,
-      "entry": 58.05,
-      "target": 58.14,
-      "sl": 56.72632,
-      "rr": 0.07,
-      "opened_at": "2026-12-13T22:39:29.552524+00:00",
-      "status": "OPEN"
-    },
-    {
-      "symbol": "BNBUSDT",
-      "side": "BUY",
-      "entry_ts": 1797141600000,
-      "entry": 456.1,
-      "target": 458.02,
-      "sl": 446.89442,
-      "rr": 0.21,
-      "opened_at": "2026-12-13T22:39:29.553787+00:00",
-      "status": "OPEN"
-    }
-  ],
+  "equity": 8047.4679525248985,
+  "open": [],
   "closed": [
     {
       "symbol": "BTCUSDT",
@@ -4685,7 +4651,52 @@
       "r_mult": -0.064,
       "closed_ts": 1797138000000,
       "equity_after": 8130.66
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "BUY",
+      "entry_ts": 1797141600000,
+      "entry": 1487.84,
+      "target": 1491.48,
+      "sl": 1448.98622,
+      "rr": 0.09,
+      "opened_at": "2026-12-13T22:39:29.551313+00:00",
+      "status": "WIN",
+      "net_pct": 0.105,
+      "r_mult": 0.04,
+      "closed_ts": 1797145200000,
+      "equity_after": 8133.92
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "BUY",
+      "entry_ts": 1797141600000,
+      "entry": 58.05,
+      "target": 58.14,
+      "sl": 56.72632,
+      "rr": 0.07,
+      "opened_at": "2026-12-13T22:39:29.552524+00:00",
+      "status": "WIN",
+      "net_pct": 0.015,
+      "r_mult": 0.007,
+      "closed_ts": 1797145200000,
+      "equity_after": 8134.45
+    },
+    {
+      "symbol": "BNBUSDT",
+      "side": "BUY",
+      "entry_ts": 1797141600000,
+      "entry": 456.1,
+      "target": 458.02,
+      "sl": 446.89442,
+      "rr": 0.21,
+      "opened_at": "2026-12-13T22:39:29.553787+00:00",
+      "status": "LOSS",
+      "net_pct": -2.158,
+      "r_mult": -1.069,
+      "closed_ts": 1797210000000,
+      "equity_after": 8047.47
     }
   ],
-  "last_scan_ts": 1797195600000
+  "last_scan_ts": 1797238800000
 }
