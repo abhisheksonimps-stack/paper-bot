@@ -1,18 +1,6 @@
 {
-  "equity": 10049.150568500316,
-  "open": [
-    {
-      "symbol": "ETHUSDT",
-      "side": "BUY",
-      "entry_ts": 1797141600000,
-      "entry": 1487.84,
-      "target": 1597.87,
-      "sl": 1448.98622,
-      "rr": 2.83,
-      "opened_at": "2026-12-13T22:39:29.560246+00:00",
-      "status": "OPEN"
-    }
-  ],
+  "equity": 9943.27164891258,
+  "open": [],
   "closed": [
     {
       "symbol": "BNBUSDT",
@@ -343,7 +331,22 @@
       "r_mult": -1.098,
       "closed_ts": 1797210000000,
       "equity_after": 10049.15
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "BUY",
+      "entry_ts": 1797141600000,
+      "entry": 1487.84,
+      "target": 1597.87,
+      "sl": 1448.98622,
+      "rr": 2.83,
+      "opened_at": "2026-12-13T22:39:29.560246+00:00",
+      "status": "LOSS",
+      "net_pct": -2.751,
+      "r_mult": -1.054,
+      "closed_ts": 1797246000000,
+      "equity_after": 9943.27
     }
   ],
-  "last_scan_ts": 1797238800000
+  "last_scan_ts": 1797318000000
 }
