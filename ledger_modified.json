@@ -1,6 +1,18 @@
 {
   "equity": 9943.27164891258,
-  "open": [],
+  "open": [
+    {
+      "symbol": "XRPUSDT",
+      "side": "BUY",
+      "entry_ts": 1797516000000,
+      "entry": 0.7631,
+      "target": 0.8956,
+      "sl": 0.71377,
+      "rr": 2.69,
+      "opened_at": "2026-12-17T16:18:37.733793+00:00",
+      "status": "OPEN"
+    }
+  ],
   "closed": [
     {
       "symbol": "BNBUSDT",
@@ -348,5 +360,5 @@
       "equity_after": 9943.27
     }
   ],
-  "last_scan_ts": 1797494400000
+  "last_scan_ts": 1797519600000
 }
