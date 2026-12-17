@@ -1,4 +1,5 @@
-=== DUAL PAPER BOT — 2026-12-17 03:03 UTC ===
-[ORIGINAL] NEW BUY BNBUSDT @ 431.4400 tgt 435.9800 sl 415.2778 RR 0.28 (12-17 01:00)
-ORIGINAL: 313 closed | win 55% | PF 0.73 | exp -0.100% | 1 open | equity $8,047 (-19.5%)
+=== DUAL PAPER BOT — 2026-12-17 09:35 UTC ===
+[ORIGINAL] NEW BUY SOLUSDT @ 55.9600 tgt 56.2200 sl 52.8641 RR 0.08 (12-17 07:00)
+[ORIGINAL] NEW BUY XRPUSDT @ 0.7561 tgt 0.7609 sl 0.7138 RR 0.11 (12-17 08:00)
+ORIGINAL: 313 closed | win 55% | PF 0.73 | exp -0.100% | 3 open | equity $8,047 (-19.5%)
 MODIFIED: 23 closed | win 30% | PF 1.13 | exp +0.228% | 0 open | equity $9,943 (-0.6%)

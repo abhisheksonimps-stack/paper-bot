@@ -11,6 +11,28 @@
       "rr": 0.28,
       "opened_at": "2026-12-17T03:03:17.545108+00:00",
       "status": "OPEN"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "BUY",
+      "entry_ts": 1797490800000,
+      "entry": 55.96,
+      "target": 56.22,
+      "sl": 52.86406,
+      "rr": 0.08,
+      "opened_at": "2026-12-17T09:35:26.372272+00:00",
+      "status": "OPEN"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "side": "BUY",
+      "entry_ts": 1797494400000,
+      "entry": 0.7561,
+      "target": 0.7609,
+      "sl": 0.71377,
+      "rr": 0.11,
+      "opened_at": "2026-12-17T09:35:26.375196+00:00",
+      "status": "OPEN"
     }
   ],
   "closed": [
@@ -4710,5 +4732,5 @@
       "equity_after": 8047.47
     }
   ],
-  "last_scan_ts": 1797472800000
+  "last_scan_ts": 1797494400000
 }
