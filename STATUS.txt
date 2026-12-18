@@ -1,4 +1,3 @@
-=== DUAL PAPER BOT — 2026-12-17 20:58 UTC ===
-[ORIGINAL] NEW BUY ETHUSDT @ 1466.8300 tgt 1467.2000 sl 1301.9409 RR 0.0 (12-17 16:00)
-ORIGINAL: 319 closed | win 55% | PF 0.76 | exp -0.088% | 1 open | equity $8,096 (-19.0%)
+=== DUAL PAPER BOT — 2026-12-18 00:15 UTC ===
+ORIGINAL: 320 closed | win 55% | PF 0.76 | exp -0.088% | 0 open | equity $8,095 (-19.1%)
 MODIFIED: 23 closed | win 30% | PF 1.13 | exp +0.228% | 1 open | equity $9,943 (-0.6%)
