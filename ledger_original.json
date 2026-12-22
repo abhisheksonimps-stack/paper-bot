@@ -1,15 +1,26 @@
 {
-  "equity": 8159.17422298728,
+  "equity": 8074.309092018068,
   "open": [
     {
-      "symbol": "ETHUSDT",
-      "side": "BUY",
-      "entry_ts": 1797912000000,
-      "entry": 1508.1,
-      "target": 1508.54,
-      "sl": 1455.47322,
-      "rr": 0.01,
-      "opened_at": "2026-12-22T05:51:12.981629+00:00",
+      "symbol": "BNBUSDT",
+      "side": "SELL",
+      "entry_ts": 1797922800000,
+      "entry": 437.6,
+      "target": 437.41,
+      "sl": 448.6956,
+      "rr": 0.02,
+      "opened_at": "2026-12-22T13:38:19.056094+00:00",
+      "status": "OPEN"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "side": "SELL",
+      "entry_ts": 1797922800000,
+      "entry": 0.7389,
+      "target": 0.7375,
+      "sl": 0.76132,
+      "rr": 0.06,
+      "opened_at": "2026-12-22T13:38:19.057534+00:00",
       "status": "OPEN"
     }
   ],
@@ -4978,7 +4989,22 @@
       "r_mult": 0.069,
       "closed_ts": 1797645600000,
       "equity_after": 8159.17
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "BUY",
+      "entry_ts": 1797912000000,
+      "entry": 1508.1,
+      "target": 1508.54,
+      "sl": 1455.47322,
+      "rr": 0.01,
+      "opened_at": "2026-12-22T05:51:12.981629+00:00",
+      "status": "LOSS",
+      "net_pct": -3.63,
+      "r_mult": -1.04,
+      "closed_ts": 1797915600000,
+      "equity_after": 8074.31
     }
   ],
-  "last_scan_ts": 1797912000000
+  "last_scan_ts": 1797940800000
 }
