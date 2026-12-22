@@ -1,6 +1,18 @@
 {
   "equity": 8159.17422298728,
-  "open": [],
+  "open": [
+    {
+      "symbol": "ETHUSDT",
+      "side": "BUY",
+      "entry_ts": 1797912000000,
+      "entry": 1508.1,
+      "target": 1508.54,
+      "sl": 1455.47322,
+      "rr": 0.01,
+      "opened_at": "2026-12-22T05:51:12.981629+00:00",
+      "status": "OPEN"
+    }
+  ],
   "closed": [
     {
       "symbol": "BTCUSDT",
@@ -4968,5 +4980,5 @@
       "equity_after": 8159.17
     }
   ],
-  "last_scan_ts": 1797890400000
+  "last_scan_ts": 1797912000000
 }
