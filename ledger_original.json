@@ -1,62 +1,6 @@
 {
-  "equity": 7990.410356724395,
-  "open": [
-    {
-      "symbol": "BTCUSDT",
-      "side": "BUY",
-      "entry_ts": 1797976800000,
-      "entry": 48042.61,
-      "target": 48080.84,
-      "sl": 44862.62494,
-      "rr": 0.01,
-      "opened_at": "2026-12-23T01:05:45.283109+00:00",
-      "status": "OPEN"
-    },
-    {
-      "symbol": "ETHUSDT",
-      "side": "BUY",
-      "entry_ts": 1797969600000,
-      "entry": 1482.53,
-      "target": 1485.0,
-      "sl": 1454.15586,
-      "rr": 0.09,
-      "opened_at": "2026-12-23T01:05:45.285070+00:00",
-      "status": "OPEN"
-    },
-    {
-      "symbol": "SOLUSDT",
-      "side": "BUY",
-      "entry_ts": 1797976800000,
-      "entry": 61.19,
-      "target": 61.58,
-      "sl": 56.70636,
-      "rr": 0.09,
-      "opened_at": "2026-12-23T01:05:45.286909+00:00",
-      "status": "OPEN"
-    },
-    {
-      "symbol": "BNBUSDT",
-      "side": "BUY",
-      "entry_ts": 1797976800000,
-      "entry": 462.6,
-      "target": 465.31,
-      "sl": 438.2218,
-      "rr": 0.11,
-      "opened_at": "2026-12-23T01:05:45.288899+00:00",
-      "status": "OPEN"
-    },
-    {
-      "symbol": "XRPUSDT",
-      "side": "BUY",
-      "entry_ts": 1797976800000,
-      "entry": 0.7858,
-      "target": 0.786,
-      "sl": 0.734029,
-      "rr": 0.0,
-      "opened_at": "2026-12-23T01:05:45.290711+00:00",
-      "status": "OPEN"
-    }
-  ],
+  "equity": 8001.5887614082,
+  "open": [],
   "closed": [
     {
       "symbol": "BTCUSDT",
@@ -5067,7 +5011,82 @@
       "r_mult": -1.055,
       "closed_ts": 1797969600000,
       "equity_after": 7990.41
+    },
+    {
+      "symbol": "BTCUSDT",
+      "side": "BUY",
+      "entry_ts": 1797976800000,
+      "entry": 48042.61,
+      "target": 48080.84,
+      "sl": 44862.62494,
+      "rr": 0.01,
+      "opened_at": "2026-12-23T01:05:45.283109+00:00",
+      "status": "LOSS",
+      "net_pct": -0.06,
+      "r_mult": -0.009,
+      "closed_ts": 1797980400000,
+      "equity_after": 7989.68
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "BUY",
+      "entry_ts": 1797969600000,
+      "entry": 1482.53,
+      "target": 1485.0,
+      "sl": 1454.15586,
+      "rr": 0.09,
+      "opened_at": "2026-12-23T01:05:45.285070+00:00",
+      "status": "WIN",
+      "net_pct": 0.027,
+      "r_mult": 0.014,
+      "closed_ts": 1797973200000,
+      "equity_after": 7990.79
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "BUY",
+      "entry_ts": 1797976800000,
+      "entry": 61.19,
+      "target": 61.58,
+      "sl": 56.70636,
+      "rr": 0.09,
+      "opened_at": "2026-12-23T01:05:45.286909+00:00",
+      "status": "WIN",
+      "net_pct": 0.497,
+      "r_mult": 0.068,
+      "closed_ts": 1797980400000,
+      "equity_after": 7996.22
+    },
+    {
+      "symbol": "BNBUSDT",
+      "side": "BUY",
+      "entry_ts": 1797976800000,
+      "entry": 462.6,
+      "target": 465.31,
+      "sl": 438.2218,
+      "rr": 0.11,
+      "opened_at": "2026-12-23T01:05:45.288899+00:00",
+      "status": "WIN",
+      "net_pct": 0.446,
+      "r_mult": 0.085,
+      "closed_ts": 1797980400000,
+      "equity_after": 8002.98
+    },
+    {
+      "symbol": "XRPUSDT",
+      "side": "BUY",
+      "entry_ts": 1797976800000,
+      "entry": 0.7858,
+      "target": 0.786,
+      "sl": 0.734029,
+      "rr": 0.0,
+      "opened_at": "2026-12-23T01:05:45.290711+00:00",
+      "status": "LOSS",
+      "net_pct": -0.115,
+      "r_mult": -0.017,
+      "closed_ts": 1797980400000,
+      "equity_after": 8001.59
     }
   ],
-  "last_scan_ts": 1797984000000
+  "last_scan_ts": 1798009200000
 }
