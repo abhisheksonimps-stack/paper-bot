@@ -1,18 +1,6 @@
 {
-  "equity": 8001.5887614082,
-  "open": [
-    {
-      "symbol": "ETHUSDT",
-      "side": "SELL",
-      "entry_ts": 1798142400000,
-      "entry": 1534.0,
-      "target": 1531.21,
-      "sl": 1606.84728,
-      "rr": 0.04,
-      "opened_at": "2026-12-24T21:55:56.180001+00:00",
-      "status": "OPEN"
-    }
-  ],
+  "equity": 7919.21393712222,
+  "open": [],
   "closed": [
     {
       "symbol": "BTCUSDT",
@@ -5098,7 +5086,22 @@
       "r_mult": -0.017,
       "closed_ts": 1797980400000,
       "equity_after": 8001.59
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "SELL",
+      "entry_ts": 1798142400000,
+      "entry": 1534.0,
+      "target": 1531.21,
+      "sl": 1606.84728,
+      "rr": 0.04,
+      "opened_at": "2026-12-24T21:55:56.180001+00:00",
+      "status": "LOSS",
+      "net_pct": -4.889,
+      "r_mult": -1.029,
+      "closed_ts": 1798192800000,
+      "equity_after": 7919.21
     }
   ],
-  "last_scan_ts": 1798185600000
+  "last_scan_ts": 1798214400000
 }
