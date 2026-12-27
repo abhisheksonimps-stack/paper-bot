@@ -1,18 +1,6 @@
 {
-  "equity": 7919.21393712222,
-  "open": [
-    {
-      "symbol": "SOLUSDT",
-      "side": "SELL",
-      "entry_ts": 1798336800000,
-      "entry": 59.83,
-      "target": 59.79,
-      "sl": 60.60096,
-      "rr": 0.05,
-      "opened_at": "2026-12-27T04:44:08.745308+00:00",
-      "status": "OPEN"
-    }
-  ],
+  "equity": 7914.718753969834,
+  "open": [],
   "closed": [
     {
       "symbol": "BTCUSDT",
@@ -5113,7 +5101,22 @@
       "r_mult": -1.029,
       "closed_ts": 1798192800000,
       "equity_after": 7919.21
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "SELL",
+      "entry_ts": 1798336800000,
+      "entry": 59.83,
+      "target": 59.79,
+      "sl": 60.60096,
+      "rr": 0.05,
+      "opened_at": "2026-12-27T04:44:08.745308+00:00",
+      "status": "LOSS",
+      "net_pct": -0.073,
+      "r_mult": -0.057,
+      "closed_ts": 1798340400000,
+      "equity_after": 7914.72
     }
   ],
-  "last_scan_ts": 1798340400000
+  "last_scan_ts": 1798365600000
 }
