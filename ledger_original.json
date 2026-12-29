@@ -1,18 +1,6 @@
 {
-  "equity": 7913.050737458324,
-  "open": [
-    {
-      "symbol": "BNBUSDT",
-      "side": "BUY",
-      "entry_ts": 1798502400000,
-      "entry": 463.0,
-      "target": 464.3,
-      "sl": 450.6968,
-      "rr": 0.11,
-      "opened_at": "2026-12-29T03:29:52.633682+00:00",
-      "status": "OPEN"
-    }
-  ],
+  "equity": 7917.242920362508,
+  "open": [],
   "closed": [
     {
       "symbol": "BTCUSDT",
@@ -5158,7 +5146,22 @@
       "r_mult": -0.022,
       "closed_ts": 1798430400000,
       "equity_after": 7913.05
+    },
+    {
+      "symbol": "BNBUSDT",
+      "side": "BUY",
+      "entry_ts": 1798502400000,
+      "entry": 463.0,
+      "target": 464.3,
+      "sl": 450.6968,
+      "rr": 0.11,
+      "opened_at": "2026-12-29T03:29:52.633682+00:00",
+      "status": "WIN",
+      "net_pct": 0.141,
+      "r_mult": 0.053,
+      "closed_ts": 1798513200000,
+      "equity_after": 7917.24
     }
   ],
-  "last_scan_ts": 1798509600000
+  "last_scan_ts": 1798542000000
 }
