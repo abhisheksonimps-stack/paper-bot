@@ -1,6 +1,18 @@
 {
   "equity": 7913.050737458324,
-  "open": [],
+  "open": [
+    {
+      "symbol": "BNBUSDT",
+      "side": "BUY",
+      "entry_ts": 1798502400000,
+      "entry": 463.0,
+      "target": 464.3,
+      "sl": 450.6968,
+      "rr": 0.11,
+      "opened_at": "2026-12-29T03:29:52.633682+00:00",
+      "status": "OPEN"
+    }
+  ],
   "closed": [
     {
       "symbol": "BTCUSDT",
@@ -5148,5 +5160,5 @@
       "equity_after": 7913.05
     }
   ],
-  "last_scan_ts": 1798484400000
+  "last_scan_ts": 1798509600000
 }
