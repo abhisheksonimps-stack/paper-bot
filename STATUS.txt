@@ -1,4 +1,5 @@
-=== DUAL PAPER BOT — 2026-12-30 09:02 UTC ===
-[ORIGINAL] NEW BUY BTCUSDT @ 48658.6700 tgt 48745.1200 sl 47607.8934 RR 0.08 (12-30 07:00)
-ORIGINAL: 344 closed | win 56% | PF 0.72 | exp -0.103% | 1 open | equity $7,917 (-20.8%)
+=== DUAL PAPER BOT — 2026-12-30 16:55 UTC ===
+[ORIGINAL] NEW BUY BTCUSDT @ 48834.0000 tgt 48957.0800 sl 47607.8934 RR 0.1 (12-30 09:00)
+[ORIGINAL] NEW BUY BNBUSDT @ 461.3000 tgt 462.5000 sl 452.3934 RR 0.13 (12-30 09:00)
+ORIGINAL: 345 closed | win 56% | PF 0.72 | exp -0.102% | 2 open | equity $7,919 (-20.8%)
 MODIFIED: 23 closed | win 30% | PF 1.13 | exp +0.228% | 4 open | equity $9,943 (-0.6%)
