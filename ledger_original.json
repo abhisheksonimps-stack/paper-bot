@@ -1,6 +1,18 @@
 {
   "equity": 7917.242920362508,
-  "open": [],
+  "open": [
+    {
+      "symbol": "BTCUSDT",
+      "side": "BUY",
+      "entry_ts": 1798614000000,
+      "entry": 48658.67,
+      "target": 48745.12,
+      "sl": 47607.8934,
+      "rr": 0.08,
+      "opened_at": "2026-12-30T09:02:41.904023+00:00",
+      "status": "OPEN"
+    }
+  ],
   "closed": [
     {
       "symbol": "BTCUSDT",
@@ -5163,5 +5175,5 @@
       "equity_after": 7917.24
     }
   ],
-  "last_scan_ts": 1798588800000
+  "last_scan_ts": 1798617600000
 }
