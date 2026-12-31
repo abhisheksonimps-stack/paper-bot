@@ -1,3 +1,5 @@
-=== DUAL PAPER BOT — 2026-12-31 11:58 UTC ===
-ORIGINAL: 348 closed | win 56% | PF 0.73 | exp -0.100% | 0 open | equity $7,934 (-20.7%)
+=== DUAL PAPER BOT — 2026-12-31 19:36 UTC ===
+[ORIGINAL] NEW SELL SOLUSDT @ 59.3700 tgt 59.3200 sl 63.1961 RR 0.01 (12-31 17:00)
+[ORIGINAL] NEW SELL BNBUSDT @ 465.1000 tgt 464.0000 sl 477.0522 RR 0.09 (12-31 16:00)
+ORIGINAL: 348 closed | win 56% | PF 0.73 | exp -0.100% | 2 open | equity $7,934 (-20.7%)
 MODIFIED: 23 closed | win 30% | PF 1.13 | exp +0.228% | 4 open | equity $9,943 (-0.6%)
