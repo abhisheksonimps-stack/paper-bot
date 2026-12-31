@@ -1,6 +1,18 @@
 {
   "equity": 7927.086646974942,
-  "open": [],
+  "open": [
+    {
+      "symbol": "SOLUSDT",
+      "side": "BUY",
+      "entry_ts": 1798682400000,
+      "entry": 61.01,
+      "target": 61.34,
+      "sl": 58.35306,
+      "rr": 0.12,
+      "opened_at": "2026-12-31T03:27:46.426838+00:00",
+      "status": "OPEN"
+    }
+  ],
   "closed": [
     {
       "symbol": "BTCUSDT",
@@ -5208,5 +5220,5 @@
       "equity_after": 7927.09
     }
   ],
-  "last_scan_ts": 1798664400000
+  "last_scan_ts": 1798682400000
 }

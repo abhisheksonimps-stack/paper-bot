@@ -1,3 +1,4 @@
-=== DUAL PAPER BOT — 2026-12-30 22:40 UTC ===
-ORIGINAL: 347 closed | win 56% | PF 0.73 | exp -0.101% | 0 open | equity $7,927 (-20.7%)
+=== DUAL PAPER BOT — 2026-12-31 03:27 UTC ===
+[ORIGINAL] NEW BUY SOLUSDT @ 61.0100 tgt 61.3400 sl 58.3531 RR 0.12 (12-31 02:00)
+ORIGINAL: 347 closed | win 56% | PF 0.73 | exp -0.101% | 1 open | equity $7,927 (-20.7%)
 MODIFIED: 23 closed | win 30% | PF 1.13 | exp +0.228% | 4 open | equity $9,943 (-0.6%)
