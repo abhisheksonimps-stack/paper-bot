@@ -1,3 +1,3 @@
-=== DUAL PAPER BOT — 2027-01-02 13:11 UTC ===
+=== DUAL PAPER BOT — 2027-01-02 19:14 UTC ===
 ORIGINAL: 353 closed | win 56% | PF 0.74 | exp -0.093% | 0 open | equity $7,975 (-20.2%)
-MODIFIED: 23 closed | win 30% | PF 1.13 | exp +0.228% | 4 open | equity $9,943 (-0.6%)
+MODIFIED: 25 closed | win 28% | PF 0.84 | exp -0.353% | 2 open | equity $9,741 (-2.6%)
