@@ -1,6 +1,40 @@
 {
   "equity": 7936.67665752282,
-  "open": [],
+  "open": [
+    {
+      "symbol": "ETHUSDT",
+      "side": "SELL",
+      "entry_ts": 1798844400000,
+      "entry": 1562.95,
+      "target": 1557.39,
+      "sl": 1632.8592,
+      "rr": 0.08,
+      "opened_at": "2027-01-02T05:11:57.012442+00:00",
+      "status": "OPEN"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "SELL",
+      "entry_ts": 1798844400000,
+      "entry": 58.92,
+      "target": 58.89,
+      "sl": 61.43262,
+      "rr": 0.01,
+      "opened_at": "2027-01-02T05:11:57.013885+00:00",
+      "status": "OPEN"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "side": "SELL",
+      "entry_ts": 1798844400000,
+      "entry": 0.7303,
+      "target": 0.7168,
+      "sl": 0.757412,
+      "rr": 0.5,
+      "opened_at": "2027-01-02T05:11:57.016821+00:00",
+      "status": "OPEN"
+    }
+  ],
   "closed": [
     {
       "symbol": "BTCUSDT",
@@ -5253,5 +5287,5 @@
       "equity_after": 7936.68
     }
   ],
-  "last_scan_ts": 1798840800000
+  "last_scan_ts": 1798862400000
 }
